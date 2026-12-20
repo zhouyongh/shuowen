@@ -1,0 +1,15 @@
+*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/SHA256SUMS
+!/阅读.html
+!/text/
+!/text/yz.md
+!/text/jd.md
+!/text/tx.md
+!/index/
+!/index/pages.tsv
+!/index/volumes.tsv
+!/index/progress.tsv
+!/index/issues.tsv
